@@ -13,7 +13,7 @@ class Program
 
             BattingScore = 73,
             BowlingScore = 82,
-            FieldingScore = 7
+            FieldingScore = 70
         };
 
         Football emp_foot = new Football()
