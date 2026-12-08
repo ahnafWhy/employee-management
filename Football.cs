@@ -12,56 +12,56 @@ namespace EmployeeManagement
 
         public string PlayerRole()
         {
-            if (DefendingScore >= 40 && DefendingScore <= 65 &&
-                PlaymakingScore >= 40 && PlaymakingScore <= 65 &&
-                AttackingScore >= 85 && AttackingScore <= 100)
+            if (DefendingScore >= (int)ScoreThreshold.Low && DefendingScore <= (int)ScoreThreshold.AboveAverage &&
+                PlaymakingScore >= (int)ScoreThreshold.Low && PlaymakingScore <= (int)ScoreThreshold.AboveAverage &&
+                AttackingScore >=(int)ScoreThreshold.Elite && AttackingScore <= (int)ScoreThreshold.Maximum)
             {
                 return "Scorer/Finisher";
             }
 
-            else if (DefendingScore >= 45 && DefendingScore <= 70 &&
-                     PlaymakingScore >= 70 && PlaymakingScore <= 90 &&
-                     AttackingScore >= 80 && AttackingScore <= 100)
+            else if (DefendingScore >= (int)ScoreThreshold.BelowAverage && DefendingScore <= (int)ScoreThreshold.Good &&
+                     PlaymakingScore >= (int)ScoreThreshold.Good && PlaymakingScore <= (int)ScoreThreshold.Elite &&
+                     AttackingScore >= (int)ScoreThreshold.VeryGood && AttackingScore <= (int)ScoreThreshold.Maximum)
             {
                 return "Winger";
             }
 
-            else if (DefendingScore >= 40 && DefendingScore <= 65 &&
-                     PlaymakingScore >= 85 && PlaymakingScore <= 100 &&
-                     AttackingScore >= 60 && AttackingScore <= 85)
+            else if (DefendingScore >= (int)ScoreThreshold.Low && DefendingScore <= (int)ScoreThreshold.AboveAverage &&
+                     PlaymakingScore >= (int)ScoreThreshold.Excellent && PlaymakingScore <= (int)ScoreThreshold.Maximum &&
+                     AttackingScore >= (int)ScoreThreshold.Medium && AttackingScore <= (int)ScoreThreshold.Excellent)
             {
                 return "Creative Playmaker";
             }
 
-            else if (DefendingScore >= 75 && DefendingScore <= 95 &&
-                     PlaymakingScore >= 65 && PlaymakingScore <= 85 &&
-                     AttackingScore >= 65 && AttackingScore <= 85)
+            else if (DefendingScore >= (int)ScoreThreshold.High && DefendingScore <= (int)ScoreThreshold.Elite &&
+                     PlaymakingScore >= (int)ScoreThreshold.AboveAverage && PlaymakingScore <= (int)ScoreThreshold.Excellent &&
+                     AttackingScore >= (int)ScoreThreshold.AboveAverage && AttackingScore <= (int)ScoreThreshold.Excellent)
             {
                 return "Box-to-Box Midfielder";
             }
-            else if (DefendingScore >= 65 && DefendingScore <= 80 &&
-                    PlaymakingScore >= 65 && PlaymakingScore <= 85 &&
-                    AttackingScore >= 65 && AttackingScore <= 85)
+            else if (DefendingScore >= (int)ScoreThreshold.AboveAverage && DefendingScore <= (int)ScoreThreshold.VeryGood &&
+                    PlaymakingScore >= (int)ScoreThreshold.AboveAverage && PlaymakingScore <= (int)ScoreThreshold.Excellent &&
+                    AttackingScore >= (int)ScoreThreshold.AboveAverage && AttackingScore <= (int)ScoreThreshold.Excellent)
             {
                 return "Central Midfielder";
             }
-            else if (DefendingScore >= 85 && DefendingScore <= 100 &&
-                     PlaymakingScore >= 65 && PlaymakingScore <= 85 &&
-                     AttackingScore >= 30 && AttackingScore <= 60)
+            else if (DefendingScore >= (int)ScoreThreshold.Excellent && DefendingScore <= (int)ScoreThreshold.Maximum &&
+                     PlaymakingScore >= (int)ScoreThreshold.AboveAverage && PlaymakingScore <= (int)ScoreThreshold.Excellent &&
+                     AttackingScore >= (int)ScoreThreshold.Low && AttackingScore <= (int)ScoreThreshold.Medium)
             {
                 return "Defensive Midfielder";
             } 
 
-            else if (DefendingScore >= 90 && DefendingScore <= 100 &&
-                 PlaymakingScore >= 40 && PlaymakingScore <= 70 &&
-                 AttackingScore >= 20 && AttackingScore <= 50)
+            else if (DefendingScore >= (int)ScoreThreshold.Elite && DefendingScore <= (int)ScoreThreshold.Maximum &&
+                 PlaymakingScore >= (int)ScoreThreshold.Low && PlaymakingScore <= (int)ScoreThreshold.Good &&
+                 AttackingScore >= (int)ScoreThreshold.Low && AttackingScore <= (int)ScoreThreshold.Average)
             {
                 return "Center Back";
             }
 
-            else if (DefendingScore >= 80 && DefendingScore <= 95 &&
-                     PlaymakingScore >= 60 && PlaymakingScore <= 80 &&
-                     AttackingScore >= 50 && AttackingScore <= 75)
+            else if (DefendingScore >= (int)ScoreThreshold.VeryGood && DefendingScore <= (int)ScoreThreshold.Elite &&
+                     PlaymakingScore >= (int)ScoreThreshold.Medium && PlaymakingScore <= (int)ScoreThreshold.VeryGood &&
+                     AttackingScore >= (int)ScoreThreshold.Average && AttackingScore <= (int)ScoreThreshold.High)
             {
                 return "Full Back";
             }

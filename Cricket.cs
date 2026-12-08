@@ -12,15 +12,15 @@ namespace EmployeeManagement
 
         public string PlayerRole()
         {
-            if(BattingScore >= 80 && BowlingScore < 60 && FieldingScore >= 50)
+            if(BattingScore >= (int)ScoreThreshold.VeryGood && BowlingScore < (int)ScoreThreshold.Medium && FieldingScore >= (int)ScoreThreshold.Average)
             {
                 return "a Batsman";
             }
-            else if (BattingScore < 60 && BowlingScore >= 80 && FieldingScore >= 50)
+            else if (BattingScore < (int)ScoreThreshold.Medium && BowlingScore >= (int)ScoreThreshold.VeryGood && FieldingScore >= (int)ScoreThreshold.Average)
             {
                 return "a Bowler";
             }
-            else if (BattingScore >= 70 && BowlingScore >= 70 && FieldingScore >= 50)
+            else if (BattingScore >= (int)ScoreThreshold.Good && BowlingScore >= (int)ScoreThreshold.Good && FieldingScore >= (int)ScoreThreshold.Average)
             {
                 return "an All-rounder";
             }

@@ -10,7 +10,7 @@ namespace EmployeeManagement
         public string EmployeeName { get; set; }
         private int? EmployeeAge;
 
-        public int? Employee_Age
+        public int? _EmployeeAge
         {
             get
             {
@@ -33,7 +33,7 @@ namespace EmployeeManagement
         {
             Console.WriteLine($"Employee ID: {EmployeeId}");
             Console.WriteLine($"Employee Name: {EmployeeName}");
-            Console.WriteLine($"Employee Age: {Employee_Age}");
+            Console.WriteLine($"Employee Age: {_EmployeeAge}");
         }
     }
 }
